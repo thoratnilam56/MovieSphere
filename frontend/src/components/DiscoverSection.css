@@ -1,0 +1,174 @@
+
+.discover-section {
+  padding: 35px 5%;
+  background: #080b14;
+  color: white;
+  scroll-margin-top: 90px;
+}
+
+.discover-heading {
+  margin-bottom: 30px;
+}
+
+.discover-heading h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.discover-heading p {
+  color: #a5a5b5;
+}
+
+.genre-section {
+  margin-bottom: 38px;
+}
+
+.genre-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.genre-heading h3 {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.genre-arrows {
+  display: flex;
+  gap: 10px;
+}
+
+.genre-arrows button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #34394a;
+  border-radius: 50%;
+  background: #171c2b;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.genre-arrows button:hover {
+  background: #e50914;
+}
+
+/* Horizontal movie row */
+.genre-movie-row {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 5px 0 15px;
+}
+
+.genre-movie-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* Consistent card dimensions */
+.genre-movie-card {
+  flex: 0 0 210px;
+  width: 210px;
+  min-width: 210px;
+  height: 390px;
+  display: flex;
+}
+
+.genre-movie-card > * {
+  width: 100%;
+  height: 100%;
+}
+
+/* Loading */
+.genre-loading {
+  color: #aaa;
+  padding: 25px 0;
+}
+
+@media (max-width: 768px) {
+  .discover-section {
+    padding: 25px 4%;
+  }
+
+  .discover-heading h2 {
+    font-size: 24px;
+  }
+
+  .genre-heading h3 {
+    font-size: 18px;
+  }
+
+  .genre-movie-card {
+    flex-basis: 155px;
+    width: 155px;
+    min-width: 155px;
+    height: 330px;
+  }
+}
+/* Fix: Show complete movie cards and action buttons */
+
+.genre-movie-card {
+  flex: 0 0 210px;
+  width: 210px;
+  min-width: 210px;
+  height: 520px;
+  display: flex;
+}
+
+.genre-movie-card > .movie-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.genre-movie-card .movie-poster {
+  height: 250px;
+  min-height: 250px;
+  flex-shrink: 0;
+}
+
+.genre-movie-card .movie-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.genre-movie-card .movie-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.genre-movie-card .quick-view-btn,
+.genre-movie-card .details-btn {
+  min-width: 0;
+  padding: 9px 4px;
+  font-size: 11px;
+}
+
+.genre-movie-card .recommend-btn {
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .genre-movie-card {
+    flex-basis: 170px;
+    width: 170px;
+    min-width: 170px;
+    height: 540px;
+  }
+
+  .genre-movie-card .movie-poster {
+    height: 230px;
+    min-height: 230px;
+  }
+}
